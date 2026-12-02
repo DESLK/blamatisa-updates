@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.1",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.1/BLAMATISA_1.0.1_win-x64.zip",
-    "sha256":  "3724dc2ced5e44c2eaf35540d5369d3afa5b29c1a6a34924faa353d6f7c90719",
-    "releaseDate":  "2026-12-02",
-    "notes":  "Noutăți v1.0.1:\n• Grafice 6 luni (Vânzări vs Încasări) \u0026 Top 5 Clienți / Top 5 Produse pe Panoul Principal\n• Borderou de Livrări / Rută pe Curier \u0026 Puncte de Lucru (Tipărire \u0026 PDF)\n• Profiluri Utilizator, Protecție PIN pe ștergeri și urmărire Operator în Jurnal Audit\n• Prețuri Speciale pe Produs per Client \u0026 Prag de Cantitate aplicate automat pe facturi și POS\n• Vânzare Rapidă POS cu cititor coduri de bare EAN, calcul rest, scădere stoc \u0026 Raport Z zilnic\n• Modalități complete de încasare \u0026 plată: Chitanță, Bon Fiscal (BF-), Card POS, OP, Ramburs Curier, BO / CEC\n• Aliniere curată în Casă \u0026 Bancă + Auto-ascundere garantată la 1 minut pentru notificările toast",
+    "version":  "1.0.2",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.2/BLAMATISA_1.0.2_win-x64.zip",
+    "sha256":  "3510c2a3fa904feb3ecfa8bc5e82df3ef3fcaa60da13f05991bb86c847ae8727",
+    "releaseDate":  "2026-12-03",
+    "notes":  "Noutăți v1.0.2:\n• Placeholder vizual de progres atât în aplicație, cât și în timpul repornirii la update OTA / .ZIP local\n• Banner de confirmare și mesaj toast după repornire când aplicația a fost actualizată cu succes\n• Aliniere curată în Casă \u0026 Bancă + catalog complet plăți (Bon Fiscal, Card POS, OP, Ramburs, BO/CEC)\n• Auto-ascundere garantată la 1 minut pentru notificările toast (cronometru .NET + WebView2 JS)",
     "mandatory":  false
 }
