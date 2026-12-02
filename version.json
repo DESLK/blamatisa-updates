@@ -1,8 +1,8 @@
 {
     "version":  "1.0.2",
     "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.2/BLAMATISA_1.0.2_win-x64.zip",
-    "sha256":  "3510c2a3fa904feb3ecfa8bc5e82df3ef3fcaa60da13f05991bb86c847ae8727",
+    "sha256":  "0fb3bba13f61efb1bf13c576f7395eca51c75ef4f954f36beddb3d9ef91335ea",
     "releaseDate":  "2026-12-03",
-    "notes":  "Noutăți v1.0.2:\n• Placeholder vizual de progres atât în aplicație, cât și în timpul repornirii la update OTA / .ZIP local\n• Banner de confirmare și mesaj toast după repornire când aplicația a fost actualizată cu succes\n• Aliniere curată în Casă \u0026 Bancă + catalog complet plăți (Bon Fiscal, Card POS, OP, Ramburs, BO/CEC)\n• Auto-ascundere garantată la 1 minut pentru notificările toast (cronometru .NET + WebView2 JS)",
+    "notes":  "Noutăți v1.0.2:\n• Personalizare meniu lateral (Sidebar): buton „👁️ Personalizează Meniul” și setări pentru a ascunde Vânzare Rapidă POS sau orice alt modul nefolosit\n• Placeholder vizual de progres atât în aplicație, cât și în timpul repornirii la update OTA / .ZIP local\n• Banner de confirmare și mesaj toast după repornire când aplicația a fost actualizată cu succes\n• Aliniere curată în Casă \u0026 Bancă + catalog complet plăți (Bon Fiscal, Card POS, OP, Ramburs, BO/CEC)\n• Auto-ascundere garantată la 1 minut pentru notificările toast (cronometru .NET + WebView2 JS)",
     "mandatory":  false
 }
