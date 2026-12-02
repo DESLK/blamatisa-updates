@@ -1,0 +1,8 @@
+{
+    "version":  "1.0.0",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.0/BLAMATISA_1.0.0_win-x64.zip",
+    "sha256":  "396DD0B2729DA36C2E20AE747B1E319E46A0455598242A0B040D6EEDDF2480B0",
+    "releaseDate":  "2026-12-02",
+    "notes":  "Prima versiune OTA BLAMATISA Gestiune si Facturare (v1.0.0).",
+    "mandatory":  false
+}
