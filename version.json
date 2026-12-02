@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.4",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.4/BLAMATISA_1.0.4_win-x64.zip",
-    "sha256":  "d4b44d2e6fbd4b8b20978af48a591f1fc7e41db6845658e8a742d8aa580d6b38",
+    "version":  "1.0.5",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.5/BLAMATISA_1.0.5_win-x64.zip",
+    "sha256":  "10ae4aa969ba78f478c75d059f90f1cfcf7475894cf3252a5a902e4f59221635",
     "releaseDate":  "2026-12-03",
-    "notes":  "Noutăți v1.0.4:\n• Optimizare viteză încărcare pagini (SQLite WAL mode + 11 indecși noi + evaluare leneșă pe tab-uri în Contabilitate \u0026 Setări + cache filtre tabele + deschidere instantanee Actualizări)\n• Design uniformizat în Chitanțe, Intrări NIR și e-Factura + tranziții ultra-rapide între pagini\n• Kit instalare complet Windows: BLAMATISA_Setup_1.0.4.exe (cu asistent grafic, scurtături Desktop/Start Menu și protecție automată a bazei de date)\n• Include toate noutățile v1.0.1–v1.0.3 (Meniu fără scroll \u0026 personalizabil, POS, Prețuri speciale, Utilizatori/PIN, Presetări Email SMTP, Placeholder OTA)",
+    "notes":  "Noutăți v1.0.5:\n• Redenumire meniuri: „Facturi Intrări (NIR)” și „Contabilitate și Rapoarte”\n• Opțiune „⏸️ Produs inactiv” în Produse \u0026 Stocuri (exclus automat din Alerte Stoc Redus și facturi noi, păstrat intact în facturile vechi, cu tab dedicat Inactive pentru reactivare rapidă)\n• Kit instalare actualizat: BLAMATISA_Setup_1.0.5.exe",
     "mandatory":  false
 }
