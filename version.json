@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.2",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.2/BLAMATISA_1.0.2_win-x64.zip",
-    "sha256":  "7627954f43dc204d8b2f4a08a11ee579782d2d943e19830244d3b8b43f53054c",
+    "version":  "1.0.3",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.3/BLAMATISA_1.0.3_win-x64.zip",
+    "sha256":  "4998ade69ce78509e00f73a1be07a0a46438b8516945e163de70e4965f366d8d",
     "releaseDate":  "2026-12-03",
-    "notes":  "Noutăți v1.0.2:\n• Personalizare meniu lateral (Sidebar): buton „👁️ Personalizează Meniul” și setări pentru a ascunde Vânzare Rapidă POS sau orice alt modul nefolosit\n• Presetări 1-click Email SMTP (Yahoo Mail, Gmail, Outlook, Domeniu propriu) + suport automat App Password Yahoo/Gmail cu spații\n• Placeholder vizual de progres atât în aplicație, cât și în timpul repornirii la update OTA / .ZIP local\n• Banner de confirmare și mesaj toast după repornire când aplicația a fost actualizată cu succes\n• Aliniere curată în Casă \u0026 Bancă + catalog complet plăți + Auto-ascundere toast 1 minut",
+    "notes":  "Noutăți v1.0.3:\n• Meniu lateral (Sidebar) compactat (~530px înălțime): toate modulele încap pe un singur ecran fără scroll, inclusiv butoanele 👁️ Meniu și 🧓 Simplu pe un rând\n• Personalizare meniu lateral (ascundere/afișare Vânzare POS și oricare alt modul nefolosit)\n• Presetări 1-click Email SMTP (Gmail, Yahoo, Outlook, Domeniu propriu) + curățare automată App Password\n• Placeholder vizual în timpul actualizării OTA / .ZIP + banner verde de confirmare după repornire\n• Aliniere curată în Casă \u0026 Bancă + metode complete de plată (Bon Fiscal, Card POS, OP, Ramburs, BO/CEC) + auto-ascundere toast 1 minut",
     "mandatory":  false
 }
