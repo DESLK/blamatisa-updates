@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.0",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.0/BLAMATISA_1.0.0_win-x64.zip",
-    "sha256":  "396DD0B2729DA36C2E20AE747B1E319E46A0455598242A0B040D6EEDDF2480B0",
+    "version":  "1.0.1",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.1/BLAMATISA_1.0.1_win-x64.zip",
+    "sha256":  "c5d403559e79b86147a451570fa8652228881a04dadf9db797abf0f34d0f19ab",
     "releaseDate":  "2026-12-02",
-    "notes":  "Prima versiune OTA BLAMATISA Gestiune si Facturare (v1.0.0).",
+    "notes":  "Noutăți v1.0.1:\n• Grafice 6 luni (Vânzări vs Încasări) \u0026 Top 5 Clienți / Top 5 Produse pe Panoul Principal\n• Borderou de Livrări / Rută pe Curier \u0026 Puncte de Lucru (Tipărire \u0026 PDF)\n• Profiluri Utilizator, Protecție PIN pe ștergeri și urmărire Operator în Jurnal Audit\n• Prețuri Speciale pe Produs per Client \u0026 Prag de Cantitate aplicate automat pe facturi și POS\n• Vânzare Rapidă POS cu cititor coduri de bare EAN, calcul rest, scădere stoc \u0026 Raport Z zilnic\n• Script 1-click Publish_OTA_Release.ps1 \u0026 Jurnal Versiuni în Suport → Actualizări",
     "mandatory":  false
 }
