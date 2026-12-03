@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.12",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.12/BLAMATISA_1.0.12_win-x64.zip",
-    "sha256":  "6024290780210d880f7ff37512ad3b275cd4c55e261494cbef85b4fbd4a10689",
+    "version":  "1.0.13",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.13/BLAMATISA_1.0.13_win-x64.zip",
+    "sha256":  "d8c37b1fe11b2ec5dd4eafe37eed1dc73ebde09b417bbe922c528dc5e224d1e6",
     "releaseDate":  "2026-12-03",
-    "notes":  "v1.0.12: Centru complet SAGA (Contabilitate) - Facturi Emise, Facturi Primite (NIR \u0026 SPV), Validare e-Factura (CIUS-RO \u0026 termen SPV), Registru de Casa (5311) \u0026 Banca (5121), Mijloace Fixe, Contracte \u0026 Deconturi (542), Rapoarte, Centralizator Lunar si Raport de Verificare in format PDF.",
+    "notes":  "v1.0.13: Mutat Casă \u0026 Bancă în categoria Contabilitate și Rapoarte din meniul lateral.",
     "mandatory":  false
 }
