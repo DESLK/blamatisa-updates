@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.6",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.6/BLAMATISA_1.0.6_win-x64.zip",
-    "sha256":  "071c16d7b8c2fdc81774c08e80b86477c5b23ef87dda1a4b094a84ea82097e87",
+    "version":  "1.0.7",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.7/BLAMATISA_1.0.7_win-x64.zip",
+    "sha256":  "0713bd95c9157e9b05e1b838b1a282a0f905249a8b42066e0dd25adffb3459fe",
     "releaseDate":  "2026-12-03",
-    "notes":  "Noutăți v1.0.6:\n• Repornire normală în prim-plan (fereastra maximizată) după actualizarea OTA / .ZIP — nu mai rămâne minimizată în bara de jos\n• Include toate funcțiile v1.0.5 (Produs inactiv, Facturi Intrări (NIR), Contabilitate și Rapoarte, optimizări WAL + indecși)\n• Kit instalare complet Windows: BLAMATISA_Setup_1.0.6.exe",
+    "notes":  "Noutăți v1.0.7:\n• Exportul de contabilitate și rapoartele contabile pentru contabilă (PDF, Pachet Contabil .ZIP, SAGA C .ZIP) se salvează implicit în folderul „Contabilitate” (cu migrare automată din „Rapoarte”)\n• Include toate noutățile v1.0.6 (repornire în prim-plan după OTA, Produs inactiv, Facturi Intrări NIR, Contabilitate și Rapoarte, SQLite WAL + indecși)\n• Kit instalare actualizat: BLAMATISA_Setup_1.0.7.exe",
     "mandatory":  false
 }
