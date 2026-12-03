@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.14",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.14/BLAMATISA_1.0.14_win-x64.zip",
-    "sha256":  "48801a569c79eb73c1cf9ae9f25dceb6a71728050741d036b87f30604c68a701",
+    "version":  "1.0.15",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.15/BLAMATISA_1.0.15_win-x64.zip",
+    "sha256":  "d7c87edc2c5f267867cd54563944b590ce6a6ca31ca5fc729eb6b2ad972e0d03",
     "releaseDate":  "2026-12-03",
-    "notes":  "v1.0.14: Opțiune Color sau Negru/Alb (Monocrom) la imprimare — salvabilă în Model Factură \u0026 Imprimantă și comutabilă direct în fereastra de Previzualizare \u0026 Tipărire.",
+    "notes":  "v1.0.15: Raport dedicat Situația Stocurilor în Contabilitate \u0026 Rapoarte (cu filtre tip, status, categorie, PDF/Print/CSV), în Produse \u0026 Stocuri (pe gestiune) și inclus automat în Pachetul Contabil (.ZIP).",
     "mandatory":  false
 }
