@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.13",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.13/BLAMATISA_1.0.13_win-x64.zip",
-    "sha256":  "d8c37b1fe11b2ec5dd4eafe37eed1dc73ebde09b417bbe922c528dc5e224d1e6",
+    "version":  "1.0.14",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.14/BLAMATISA_1.0.14_win-x64.zip",
+    "sha256":  "48801a569c79eb73c1cf9ae9f25dceb6a71728050741d036b87f30604c68a701",
     "releaseDate":  "2026-12-03",
-    "notes":  "v1.0.13: Mutat Casă \u0026 Bancă în categoria Contabilitate și Rapoarte din meniul lateral.",
+    "notes":  "v1.0.14: Opțiune Color sau Negru/Alb (Monocrom) la imprimare — salvabilă în Model Factură \u0026 Imprimantă și comutabilă direct în fereastra de Previzualizare \u0026 Tipărire.",
     "mandatory":  false
 }
