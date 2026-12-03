@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.11",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.11/BLAMATISA_1.0.11_win-x64.zip",
-    "sha256":  "aacad65bdcef3af56b720b717e0df5670238dba4bc6f339edfee6e6e3359c76b",
+    "version":  "1.0.12",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.12/BLAMATISA_1.0.12_win-x64.zip",
+    "sha256":  "6024290780210d880f7ff37512ad3b275cd4c55e261494cbef85b4fbd4a10689",
     "releaseDate":  "2026-12-03",
-    "notes":  "v1.0.11: Rapoarte contabile complete in Contabilitate \u0026 Rapoarte + Pachet Contabil (.ZIP): Registrul Jurnal, Registrul Inventar (OMFP 2634/2015), Jurnal de Vanzari \u0026 Jurnal de Cumparari, Situatie Clienti (4111) \u0026 Situatie Furnizori (401), Registrul de Evidenta Fiscala (OPANAF 3254/2017) si Cont de Profit si Pierdere (F20/121).",
+    "notes":  "v1.0.12: Centru complet SAGA (Contabilitate) - Facturi Emise, Facturi Primite (NIR \u0026 SPV), Validare e-Factura (CIUS-RO \u0026 termen SPV), Registru de Casa (5311) \u0026 Banca (5121), Mijloace Fixe, Contracte \u0026 Deconturi (542), Rapoarte, Centralizator Lunar si Raport de Verificare in format PDF.",
     "mandatory":  false
 }
