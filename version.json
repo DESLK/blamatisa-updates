@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.8",
-    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.8/BLAMATISA_1.0.8_win-x64.zip",
-    "sha256":  "3c04c7af543de43728b9be0b943c2f89388264df893db4d64e90777a7ae218e2",
+    "version":  "1.0.9",
+    "downloadUrl":  "https://github.com/DESLK/blamatisa-updates/releases/download/v1.0.9/BLAMATISA_1.0.9_win-x64.zip",
+    "sha256":  "af80f8ecead5d353dd6d383f0a39351d735980ec004d94eba613039c1e984e36",
     "releaseDate":  "2026-12-03",
-    "notes":  "Noutăți v1.0.8:\n• Introducere produs nou pe Categorie direct din Factura de Intrări (NIR) — inclusiv din butonul „✨ Produs Nou” și din rândurile preluate din e-Factura („✨ Creează în catalog”), plus filtru pe Categorie în fereastra NIR\n• Include toate funcțiile v1.0.7 (folder export Contabilitate, repornire în prim-plan după OTA, Produs inactiv, optimizări SQLite WAL)\n• Kit instalare complet Windows: BLAMATISA_Setup_1.0.8.exe",
+    "notes":  "Noutăți v1.0.9:\n• Adăugare „➕ Partener Nou” (cu căutare automată ANAF după CUI) direct din Facturi Intrări (NIR) și din Facturi de Ieșire, cu selecție imediată pe document\n• Include introducerea de „✨ Produs Nou” pe Categorie în NIR, folderul Contabilitate, repornirea în prim-plan și toate optimizările v1.0.8\n• Kit instalare complet Windows: BLAMATISA_Setup_1.0.9.exe",
     "mandatory":  false
 }
